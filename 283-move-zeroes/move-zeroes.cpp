@@ -7,17 +7,13 @@ public:
                 int temp = nums[i];
                 nums[i] = nums[j];
                 nums[j] = temp;
-                i++;
-                j++;
             }
             else if (nums[i] == 0 && nums[j] == 0) {
                 j++;
             }
-            else {
+            else{
                 i++;
-                if (j <= i) {
-                    j = i + 1;
-                }
+                j=i+1;
             }
         }
     }
